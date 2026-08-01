@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Girlfriend Day Ninu ❤️</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:linear-gradient(135deg,#ff9acb,#ffd6ea,#fff5fa);
+overflow-x:hidden;
+color:#333;
+}
+
+section{
+min-height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+padding:40px;
+text-align:center;
+}
+
+h1{
+font-size:60px;
+color:#ff2d88;
+margin-bottom:20px;
+}
+
+h2{
+font-size:40px;
+color:#ff4fa3;
+margin-bottom:20px;
+}
+
+p{
+font-size:22px;
+line-height:1.8;
+max-width:900px;
+}
+
+.start-btn{
+margin-top:30px;
+padding:18px 35px;
+font-size:22px;
+border:none;
+border-radius:50px;
+background:#ff2d88;
+color:white;
+cursor:pointer;
+box-shadow:0 0 20px rgba(255,45,136,.4);
+}
+
+.start-btn:hover{
+transform:scale(1.05);
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:25px;
+max-width:900px;
+box-shadow:0 10px 30px rgba(0,0,0,.1);
+}
+
+.heart{
+position:fixed;
+top:-20px;
+font-size:30px;
+animation:fall linear infinite;
+pointer-events:none;
+z-index:999;
+}
+
+@keyframes fall{
+to{
+transform:translateY(120vh);
+}
+}
+
+.glow{
+animation:glow 2s infinite alternate;
+}
+
+@keyframes glow{
+from{
+text-shadow:0 0 10px #ff70b8;
+}
+to{
+text-shadow:0 0 25px #ff2d88;
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<section>
+
+<h1 class="glow">💖 Happy Girlfriend Day 💖</h1>
+
+<h2>For Ninu ❤️</h2>
+
+<p>
+
+Some people enter our lives and make everything brighter.
+
+Today is dedicated to someone special.
+
+Someone kind.
+
+Someone caring.
+
+Someone unforgettable.
+
+And that person is you.
+
+✨ Ninu ✨
+
+</p>
+
+<button class="start-btn"
+onclick="document.getElementById('reasons').scrollIntoView();">
+
+❤️ Open My Surprise ❤️
+
+</button>
+
+</section>
+
+<section id="reasons">
+
+<div class="card">
+
+<h2>💯 100 Reasons Why You're Special</h2>
+
+<p id="reasonText">
+
+Click below to discover reasons ❤️
+
+</p>
+
+<br>
+
+<button class="start-btn"
+onclick="nextReason()">
+
+Show Next Reason ❤️
+
+</button>
+
+</div>
+
+</section>
+
+<script>
+
+for(let i=0;i<50;i++){
+
+let heart=document.createElement("div");
+
+heart.className="heart";
+
+heart.innerHTML="❤️";
+
+heart.style.left=Math.random()*100+"vw";
+
+heart.style.animationDuration=(5+Math.random()*8)+"s";
+
+heart.style.opacity=Math.random();
+
+document.body.appendChild(heart);
+
+}
+
+const reasons=[
+
+"Your smile is beautiful.",
+"Your kindness is inspiring.",
+"Your laugh makes everything better.",
+"You are caring.",
+"You are supportive.",
+"Your happiness matters.",
+"Your positivity is contagious.",
+"You're fun to talk to.",
+"You make ordinary moments special.",
+"You always try your best."
+
+];
+
+let index=0;
+
+function nextReason(){
+
+document.getElementById("reasonText").innerHTML=reasons[index];
+
+index++;
+
+if(index>=reasons.length){
+
+index=0;
+
+}
+
+}
+
+</script>
+
+</body>
+</html>
